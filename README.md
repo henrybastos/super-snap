@@ -2,6 +2,10 @@
 
 **Super Snap** is a Blockbench plugin that provides guided edge midpoint, face center, and vertex snapping designed to make precision alignment easier without disrupting the regular Blockbench workflow.
 
+<p align="center">
+  <img src="super-snap-logo.png" alt="Super Snap Logo" width="222" />
+</p>
+
 > [!WARNING]
 > This plugin was vibe coded with AI and may present unknown instabilities (which is why it has not been published as an official Blockbench plugin). Always make backups of your projects and use it at your own risk.
 
@@ -39,6 +43,18 @@ Available for **Object** and **Edge / Face** scopes:
 2. Click **Edge** or **Face** in **Snap Tools** (or select the tool from the Edit toolbar).
 3. Follow the on-screen prompts to pick your origin reference/point (skipped for **Pivot**) and target reference/point.
 4. Press `Esc` at any time to cancel and return to your previous tool.
+
+## Installation
+
+Because this plugin is not published in the official Blockbench Plugin Store, you can load it directly from its URL:
+
+1. Open **Blockbench**.
+2. Go to **File** → **Plugins...** to open the Plugins window.
+3. Click the **Load Plugin from URL** button (the globe/link icon in the top-right corner of the Plugins window).
+4. Paste the following URL and confirm:
+   ```text
+   https://raw.githubusercontent.com/henrybastos/super-snap/main/super_snap.js
+   ```
 
 ## Requirements
 

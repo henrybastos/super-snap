@@ -981,7 +981,7 @@
   Plugin.register('super_snap', {
     title: 'Super Snap',
     author: 'Henry Bastos da Silva',
-    icon: 'icon.svg',
+    icon: 'https://raw.githubusercontent.com/henrybastos/super-snap/main/icon.svg',
     description: 'Guided edge midpoint and face center snapping for objects, edges/faces, or pivot points.',
     tags: ['Tools', 'Modeling', 'Workflow'],
     version: '1.0.0',
