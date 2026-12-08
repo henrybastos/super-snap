@@ -11,7 +11,7 @@
 
 ## Showcase
 
-<video src="super-snap-showcase-video.mp4" controls muted width="100%">
+<video src="https://github-production-user-asset-6210df.s3.amazonaws.com/52334388/734252722-570463ba-158b-4916-9add-e57c846583a8.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVCODYLSA53PQK4ZA%2F20261208%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261208T172249Z&X-Amz-Expires=300&X-Amz-Signature=a75b91b9fbc70a5592131d60eaa196ee6bccdfd20fc918d44d5b5623f3ffffcf&X-Amz-SignedHeaders=host&response-content-type=video%2Fmp4" controls muted width="100%">
   Your browser does not support embedded video. <a href="super-snap-showcase-video.mp4">Watch the showcase video</a>.
 </video>
 
